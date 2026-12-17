@@ -1,0 +1,15 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: "Segoe UI", system-ui, sans-serif; background: #eef1f6; color: #172033; }
+main { max-width: 960px; margin: 0 auto; padding: 32px 16px; }
+h1 { margin: 0 0 24px; font-size: 2rem; }
+.controls { display: flex; flex-wrap: wrap; gap: 12px; align-items: end; }
+label { display: grid; gap: 4px; flex: 1 1 200px; font-size: .9rem; }
+input, select, button { font: inherit; padding: 9px 12px; border: 1px solid #a9b3c6; border-radius: 6px; background: #fff; color: inherit; }
+button { cursor: pointer; }
+:focus-visible { outline: 3px solid #2857d9; outline-offset: 2px; }
+#catalog { display: grid; grid-template-columns: repeat(auto-fill, minmax(210px, 1fr)); gap: 16px; padding: 0; list-style: none; }
+.card { display: flex; flex-direction: column; padding: 16px; background: #fff; border: 1px solid #d5dbe7; border-radius: 10px; }
+.card-name { margin: 0 0 4px; font-size: 1.05rem; }
+.card-category { margin: 0 0 20px; color: #5b657a; }
+.card-price { margin: auto 0 0; font-size: 1.4rem; font-weight: 700; color: #2857d9; }
+#empty { padding: 40px; text-align: center; background: #fff; border-radius: 10px; }
